@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CadastrodeEventos.Views.ContratacaodeEvento"
+             Title="ContratacaodeEvento" NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#fcf4ec">
+
+    <VerticalStackLayout Padding="12" Spacing="15">
+        <Image Source="marca.png" HeightRequest="80" HorizontalOptions="StartAndExpand"/>
+        <Label Text="Reserve seu sonho:" HorizontalTextAlignment="Center" TextColor ="#3d184a" FontSize="30" FontFamily="Cinzel"/>
+        
+        <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1">
+
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="7"/>
+            </Border.StrokeShape>
+
+            <VerticalStackLayout Spacing="15">                
+                <Label Text="Escolha sua Celebração:" HorizontalTextAlignment="Center" TextColor ="#3d184a" FontSize="20" FontFamily="Cinzel"/>
+                <Picker x:Name="pck_evento" Title="Selecione o Evento:" ItemDisplayBinding="{Binding TipoEvento}" TextColor="#3d184a" TitleColor="#C9A24D" BackgroundColor="#fcf4ec" FontFamily="PoppinsSemiBold"  FontSize="12"/>
+
+                <Label Text="Escolha seu Espaço dos Sonhos" HorizontalTextAlignment="Center" TextColor ="#3d184a" FontSize="20" FontFamily="Cinzel"/>
+                <Picker x:Name="pck_local" Title="Selecione o Espaço:" ItemDisplayBinding="{Binding Locais}" TextColor="#3d184a" TitleColor="#C9A24D" BackgroundColor="#fcf4ec" FontFamily="PoppinsSemiBold" FontSize="12"/>
+
+                    <Label Text="Quantidade de convidados" HorizontalTextAlignment="Center" TextColor ="#3d184a" FontSize="20" FontFamily="Cinzel"/>
+                    <Entry x:Name="txt_convidados" Keyboard="Numeric" Placeholder="Digite de 1 a 300" TextColor="#3d184a" BackgroundColor="#fcf4ec"/>
+                
+                <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
+
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="7"/>
+                    </Border.StrokeShape>
+
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="Período do Evento" HorizontalTextAlignment="Center" TextColor ="#3d184a" FontSize="20" FontFamily="Cinzel"/>
+
+                        <HorizontalStackLayout Spacing="20">
+                            <Label Text="Data de Início: " TextColor="#3d184a" VerticalTextAlignment="Center" FontFamily="PoppinsSemiBold"/>
+                            <DatePicker x:Name="dtpck_inicio" DateSelected="dtpck_inicio_DateSelected" Format="dd/MM/yyyy" TextColor="#3d184a" FontFamily="PoppinsSemiBold" FontSize="12"/>
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Spacing="10">
+                            <Label Text="Data de Término: " TextColor="#3d184a" VerticalTextAlignment="Center" FontFamily="PoppinsSemiBold"/>
+                            <DatePicker x:Name="dtpck_termino" Format="dd/MM/yyyy" TextColor="#3d184a" FontFamily="PoppinsSemiBold" FontSize="12"/>
+                        </HorizontalStackLayout>
+
+                    </VerticalStackLayout>
+                </Border>
+
+                <Button Text="Avançar" BackgroundColor="#3d184a" Clicked="Button_Clicked"/>
+
+            </VerticalStackLayout>
+
+        </Border>
+        <Button Text="Voltar" BackgroundColor="#3d184a" HorizontalOptions="Start" Clicked="Button_Clicked_1"/>
+    </VerticalStackLayout>
+
+</ContentPage>

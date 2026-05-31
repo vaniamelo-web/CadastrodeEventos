@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CadastrodeEventos.Views.LocaisparaCelebracao"
+             Title="LocaisparaCelebracao"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#fcf4ec">
+    <ScrollView>
+        <VerticalStackLayout Padding="12" Spacing="20">
+            <Image Source="marca.png" HeightRequest="100" HorizontalOptions="StartAndExpand"/>
+
+            <Border Stroke="#C9A24D" StrokeThickness="1" Padding="10" Margin="20">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="10">
+
+                    <Label Text="Salão Imperial" HorizontalOptions="Center" FontFamily="Cinzel" FontSize="30" TextColor="#3d184a"/>
+                    <Image Source="lugar1.png" HeightRequest="300"/>
+
+                </VerticalStackLayout>
+
+            </Border>
+            
+            <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1" Margin="20">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Recanto das Águas" VerticalOptions="Center" HorizontalOptions="Center" TextColor="#3d184a" FontSize="30" FontFamily="Cinzel"/>
+                    <Image Source="lugar2.png" HeightRequest="300"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="7"/>
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Jardim Encantado" VerticalOptions="Center" HorizontalOptions="Center" TextColor="#3d184a" FontSize="35" FontFamily="Cinzel"/>
+                    <Image Source="lugar3.png" HeightRequest="300"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Padding="20" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Costa Dourada" VerticalOptions="Center" HorizontalOptions="Center" TextColor="#3d184a" FontSize="35" FontFamily="Cinzel"/>
+                    <Image Source="lugar4.png" HeightRequest="300"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Padding="20" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Mirante dos Céus" VerticalOptions="Center" HorizontalOptions="Center" TextColor="#3d184a" FontSize="35" FontFamily="Cinzel"/>
+                    <Image Source="lugar5.png" HeightRequest="300"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Padding="20" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Chácara Primavera" VerticalOptions="Center" HorizontalOptions="Center" TextColor="#3d184a" FontSize="35" FontFamily="Cinzel"/>
+                    <Image Source="lugar6.png" HeightRequest="300"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="Voltar" BackgroundColor="#3d184a" HorizontalOptions="Start" FontFamily="PoppinsSemiBold" Clicked="Button_Clicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
