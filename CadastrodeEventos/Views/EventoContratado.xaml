@@ -5,79 +5,96 @@
              Title="EventoContratado"
              NavigationPage.HasNavigationBar="False"
              BackgroundColor="#fcf4ec">
-
-    <VerticalStackLayout Padding="10" Spacing="8">
-        <Image Source="marca.png" HeightRequest="80" HorizontalOptions="StartAndExpand"/>   
+    <ScrollView>
+        <VerticalStackLayout Padding="10" Spacing="8">
+            <Image Source="marca.png" HeightRequest="80" HorizontalOptions="StartAndExpand"/>
             <Label Text="Sua celebração foi planejada com sucesso:" FontSize="20" TextColor="#3d184a" FontFamily="Cinzel" HorizontalTextAlignment="Center"/>
-        
 
-        <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
-            <Border.StrokeShape>
-            <RoundRectangle CornerRadius="7"/>
-        </Border.StrokeShape>
 
-        <VerticalStackLayout>
-            <Label Text="{Binding EventoSelecionado.TipoEvento}" TextColor="#3d184a" FontSize="25" FontFamily="Cinzel" HorizontalTextAlignment="Center" FontAttributes="Bold"/>
+            <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="7"/>
+                </Border.StrokeShape>
 
-                <Label Text="{Binding LocalSelecionado.Locais}" TextColor="#3d184a" FontSize="25" FontFamily="Cinzel" HorizontalTextAlignment="Center" FontAttributes="Bold"/>
-                <Image Source="{Binding LocalSelecionado.Imagem}" HeightRequest="140" WidthRequest="220" Aspect="AspectFill">
-                    <Image.Clip>
-                        <RoundRectangleGeometry Rect="0,0,220,140"
+                <VerticalStackLayout>
+                    <Label Text="{Binding EventoSelecionado.TipoEvento}" TextColor="#3d184a" FontSize="25" FontFamily="Cinzel" HorizontalTextAlignment="Center" FontAttributes="Bold"/>
+
+                    <Label Text="{Binding LocalSelecionado.Locais}" TextColor="#3d184a" FontSize="25" FontFamily="Cinzel" HorizontalTextAlignment="Center" FontAttributes="Bold"/>
+                    <Image Source="{Binding LocalSelecionado.Imagem}" HeightRequest="140" WidthRequest="220" Aspect="AspectFill">
+                        <Image.Clip>
+                            <RoundRectangleGeometry Rect="0,0,220,140"
                                 CornerRadius="20"/>
-                    </Image.Clip>
-                </Image>
+                        </Image.Clip>
+                    </Image>
 
-            </VerticalStackLayout>
-        </Border>
-
-        <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
-
-            <Border.StrokeShape>
-                <RoundRectangle CornerRadius="7"/>
-            </Border.StrokeShape>
-
-            <VerticalStackLayout HorizontalOptions="CenterAndExpand">
-                    <Label Text="Convidados" FontSize="14" TextColor="#3d184a" FontFamily="Cinzel"/>
-                    <Label Text="{Binding QntConvidado}" FontSize="30" TextColor="#3d184a" FontFamily="PoppinsSemiBold" HorizontalOptions="CenterAndExpand"/>
                 </VerticalStackLayout>
-        
-        </Border>
+            </Border>
 
-        <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
+            <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
 
-            <Border.StrokeShape>
-                <RoundRectangle CornerRadius="7"/>
-            </Border.StrokeShape>
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="7"/>
+                </Border.StrokeShape>
 
-            <Grid RowDefinitions="Auto, Auto" ColumnDefinitions="*, *, *" RowSpacing="10">
+                <VerticalStackLayout HorizontalOptions="CenterAndExpand">
+                    <Label Text="Convidados" FontSize="14" TextColor="#3d184a" FontFamily="Cinzel"/>
+                    <Label Text="{Binding QntConvidado}" FontSize="30" TextColor="#C9A24D" FontFamily="PoppinsSemiBold" HorizontalOptions="CenterAndExpand"/>
+                </VerticalStackLayout>
 
-                <Label Grid.Row="0" Grid.Column="0" Text="Início: " TextColor="#C9A24D" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
-                <Label Grid.Row="0" Grid.Column="1" Text="Término: " TextColor="#C9A24D" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
-                <Label Grid.Row="0" Grid.Column="2" Text="Duração: " TextColor="#C9A24D" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+            </Border>
 
-                <Label Grid.Row="1" Grid.Column="0" Text="{Binding Datainicio, StringFormat='{}{0:dd/MM/yyyy}'}" TextColor="#3d184a" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
-                <Label Grid.Row="1" Grid.Column="1" Text="{Binding Datatermino, StringFormat='{}{0:dd/MM/yyyy}'}" TextColor="#3d184a" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
-                <Label Grid.Row="1" Grid.Column="2" Text="{Binding DiasEvento}" TextColor="#3d184a" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+            <Border Padding="15" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
 
-            </Grid>
-        </Border>
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="7"/>
+                </Border.StrokeShape>
 
-       <Border Stroke="#C9A24D" StrokeThickness="1" Padding="20" Margin="10">
+                <VerticalStackLayout>
 
-            <Border.StrokeShape>
-                <RoundRectangle CornerRadius="7"/>
-            </Border.StrokeShape>
-                                       
-            <VerticalStackLayout Spacing="5">
-                <Label Text="Valor Total  do Evento: " FontSize="32" FontAttributes="Bold" TextColor="#3d184a" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
-                <Label Text="{Binding ValorTotal, StringFormat='{}{0:c}'}" FontSize="32" FontAttributes="Bold" TextColor="#C9A24D" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
-            </VerticalStackLayout>
+                    <Label Text="Custo por Convidado:" HorizontalTextAlignment="Center" TextColor="#3d184a" FontFamily="Cinzel"/>
 
-        </Border>
+                    <Label Text="{Binding LocalSelecionado.ValorConvidado, StringFormat='R$ {0:N2}'}" HorizontalTextAlignment="Center" FontSize="25" TextColor="#C9A24D" FontFamily="PoppinsSemiBold"/>
 
-        <Label Text="Obrigado por escolher a Eternize." FontSize="20" TextColor="#3d184a" FontFamily="Cinzel" HorizontalTextAlignment="Center"/>
+                </VerticalStackLayout>
 
-        <Button Text="Voltar" BackgroundColor="#3d184a" FontFamily="PoppinsSemiBold" Clicked="Button_Clicked" HorizontalOptions="Start"/>
+            </Border>
 
-    </VerticalStackLayout>
+            <Border Padding="10" Stroke="#C9A24D" StrokeThickness="1" Margin="10">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="7"/>
+                </Border.StrokeShape>
+
+                <Grid RowDefinitions="Auto, Auto" ColumnDefinitions="*, *, *" RowSpacing="10">
+
+                    <Label Grid.Row="0" Grid.Column="0" Text="Início: " TextColor="#C9A24D" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+                    <Label Grid.Row="0" Grid.Column="1" Text="Término: " TextColor="#C9A24D" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+                    <Label Grid.Row="0" Grid.Column="2" Text="Duração: " TextColor="#C9A24D" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+
+                    <Label Grid.Row="1" Grid.Column="0" Text="{Binding Datainicio, StringFormat='{}{0:dd/MM/yyyy}'}" TextColor="#3d184a" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+                    <Label Grid.Row="1" Grid.Column="1" Text="{Binding Datatermino, StringFormat='{}{0:dd/MM/yyyy}'}" TextColor="#3d184a" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+                    <Label Grid.Row="1" Grid.Column="2" Text="{Binding DiasEvento}" TextColor="#3d184a" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+
+                </Grid>
+            </Border>
+           
+            <Border Stroke="#C9A24D" StrokeThickness="1" Padding="20" Margin="10">
+
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="7"/>
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Valor Total  do Evento: " FontAttributes="Bold" FontSize="32" TextColor="#3d184a" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+                    <Label Text="{Binding ValorTotal, StringFormat='{}{0:c}'}" FontSize="32" FontAttributes="Bold" TextColor="#C9A24D" FontFamily="PoppinsSemiBold" HorizontalTextAlignment="Center"/>
+                </VerticalStackLayout>
+
+            </Border>
+
+            <Label Text="Obrigado por escolher a Eternize." FontSize="20" TextColor="#3d184a" FontFamily="Cinzel" HorizontalTextAlignment="Center"/>
+
+            <Button Text="Voltar" BackgroundColor="#3d184a" FontFamily="PoppinsSemiBold" Clicked="Button_Clicked" HorizontalOptions="Start"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
 </ContentPage>
